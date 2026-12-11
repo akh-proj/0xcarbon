@@ -1,0 +1,100 @@
+{
+  "origin": "london",
+  "destination": "bordeaux-france",
+  "status": "verified",
+  "mode": "rail",
+  "summary": "London St Pancras → Paris Gare du Nord (Eurostar), Métro 4 to Montparnasse, TGV to Bordeaux Saint-Jean; one change of train plus the cross-Paris transfer, about 6 h",
+  "outward": {
+    "legs": [
+      {
+        "from": "London St Pancras International",
+        "to": "Paris Gare du Nord",
+        "operator": "Eurostar",
+        "duration_min": 148
+      },
+      {
+        "from": "Paris Montparnasse",
+        "to": "Bordeaux Saint-Jean",
+        "operator": "SNCF TGV INOUI",
+        "duration_min": 123
+      }
+    ],
+    "changes": 1,
+    "transfer_allowance_min": 70,
+    "typical_total_min": 341,
+    "services_per_day": 10,
+    "service_days": "daily"
+  },
+  "return": {
+    "legs": [
+      {
+        "from": "Bordeaux Saint-Jean",
+        "to": "Paris Montparnasse",
+        "operator": "SNCF TGV INOUI",
+        "duration_min": 129
+      },
+      {
+        "from": "Paris Gare du Nord",
+        "to": "London St Pancras International",
+        "operator": "Eurostar",
+        "duration_min": 148
+      }
+    ],
+    "changes": 1,
+    "transfer_allowance_min": 126,
+    "typical_total_min": 403,
+    "services_per_day": null,
+    "service_days": "daily"
+  },
+  "door_to_door_hours": 8.2,
+  "arrival_station": "Bordeaux Saint-Jean",
+  "local_transport": "Saint-Jean is south of the centre; tram line C runs from the station towards the centre. The exact line and scheduled time to the stay areas were not confirmed.",
+  "stay_areas": [
+    {
+      "name": "Saint-Pierre / Vieux Bordeaux",
+      "why": "The historic, central and lively part of the city; the first-visit base, per the tourism office.",
+      "from_station": "From Bordeaux Saint-Jean: tram towards the centre (TBM line C serves the station); the official line and scheduled time were not confirmed."
+    },
+    {
+      "name": "Saint-Michel / Sainte-Croix",
+      "why": "Closer to Saint-Jean while still inside the historic inner city; convenient for a car-free arrival.",
+      "from_station": "From Bordeaux Saint-Jean: walkable or one tram stop; official line and time not confirmed."
+    }
+  ],
+  "rejected_alternative": "Faster returns with 95–100 minutes between Paris Montparnasse and Gare du Nord were shown and rejected: that gap does not cover ~30 minutes on Métro line 4 plus Eurostar's 75–90-minute check-in. No direct London–Bordeaux Eurostar was offered on either date; every result showed one change.",
+  "sources": [
+    {
+      "title": "Eurostar dated search, London → Bordeaux, 16 Oct 2026 (outward, 11:31 itinerary expanded)",
+      "url": "https://www.eurostar.com/search/rw-en?origin=7015400&destination=8758100&adult=1&outbound=2026-10-16&inbound=2026-10-19",
+      "accessed": "2026-09-15"
+    },
+    {
+      "title": "Eurostar dated search, Bordeaux → London, 19 Oct 2026 (return, 15:47 itinerary expanded)",
+      "url": "https://www.eurostar.com/search/rw-en?origin=7015400&destination=8758100&adult=1&outbound=2026-10-16&inbound=2026-10-19&direction=inbound",
+      "accessed": "2026-09-15"
+    },
+    {
+      "title": "Eurostar: Paris Gare du Nord station guide (Métro line 4 to Montparnasse)",
+      "url": "https://www.eurostar.com/rw-en/travel-info/your-trip/stations/paris-gare-du-nord",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Eurostar: arriving at the station (recommended check-in times)",
+      "url": "https://www.eurostar.com/rw-en/travel-info/your-trip/check-in",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Bordeaux tourism: Vieux Bordeaux",
+      "url": "https://www.bordeaux-tourisme.com/quartier/vieux-bordeaux.html",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Bordeaux tourism: transport",
+      "url": "https://www.bordeaux-tourisme.com/transports",
+      "accessed": "2026-09-14"
+    }
+  ],
+  "checked": "2026-09-15",
+  "travel_dates_checked": "out 2026-10-16 (Fri), back 2026-10-19 (Mon)",
+  "notes": "OUTWARD 16 Oct: 11:31→14:59 Eurostar to Gare du Nord, Métro line 4 (towards Bagneux-Lucie Aubrac) to Montparnasse-Bienvenüe, 16:09→18:12 TGV INOUI; 5h 41m with 70 min between Paris stations - enough, because a TGV needs no check-in. Ten distinct departure-arrival pairs were offered that day. RETURN 19 Oct: 15:47→17:56 TGV INOUI to Montparnasse, Métro 4 to Gare du Nord, 20:02→21:30 Eurostar; 6h 43m with 126 min between stations, leaving 6–21 minutes over the transfer plus check-in allowance. The distance model gives 12h 12m for this journey."
+}

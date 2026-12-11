@@ -1,0 +1,58 @@
+{
+  "origin": "<origin key from data/origins.json>",
+  "destination": "<destination-slug>",
+  "status": "draft",
+  "mode": "rail",
+  "summary": "<origin station> → <arrival station>, <direct | one change at X>",
+  "outward": {
+    "legs": [
+      {
+        "from": "<station>",
+        "to": "<station>",
+        "operator": "<operator>",
+        "duration_min": null
+      }
+    ],
+    "changes": 0,
+    "transfer_allowance_min": null,
+    "typical_total_min": null,
+    "services_per_day": null,
+    "service_days": ""
+  },
+  "return": {
+    "legs": [
+      {
+        "from": "<station>",
+        "to": "<station>",
+        "operator": "<operator>",
+        "duration_min": null
+      }
+    ],
+    "changes": 0,
+    "transfer_allowance_min": null,
+    "typical_total_min": null,
+    "services_per_day": null,
+    "service_days": ""
+  },
+  "door_to_door_hours": null,
+  "arrival_station": "<arrival station>",
+  "local_transport": "",
+  "stay_areas": [
+    {
+      "name": "<neighbourhood>",
+      "why": "<who it suits and why>",
+      "from_station": "<how to get there from the arrival station>"
+    }
+  ],
+  "rejected_alternative": null,
+  "sources": [
+    {
+      "title": "<operator timetable page>",
+      "url": "https://",
+      "accessed": "YYYY-MM-DD"
+    }
+  ],
+  "checked": null,
+  "travel_dates_checked": "out YYYY-MM-DD, back YYYY-MM-DD",
+  "notes": "What to check, and anything a reader planning this would want to know."
+}

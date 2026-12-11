@@ -1,0 +1,85 @@
+{
+  "origin": "london",
+  "destination": "bruges-belgium",
+  "status": "verified",
+  "mode": "rail",
+  "summary": "London St Pancras → Brussels-Midi (Eurostar) → Brugge (SNCB), one change, about 3½ h",
+  "outward": {
+    "legs": [
+      {
+        "from": "London St Pancras International",
+        "to": "Brussels-Midi/Zuid",
+        "operator": "Eurostar ES 9110",
+        "duration_min": 121
+      },
+      {
+        "from": "Brussels-Midi/Zuid",
+        "to": "Brugge",
+        "operator": "SNCB 1531",
+        "duration_min": 57
+      }
+    ],
+    "changes": 1,
+    "transfer_allowance_min": 24,
+    "typical_total_min": 202,
+    "services_per_day": 6,
+    "service_days": "daily"
+  },
+  "return": {
+    "legs": [
+      {
+        "from": "Brugge",
+        "to": "Brussels-Midi/Zuid",
+        "operator": "SNCB 2805",
+        "duration_min": 58
+      },
+      {
+        "from": "Brussels-Midi/Zuid",
+        "to": "London St Pancras International",
+        "operator": "Eurostar ES 9113",
+        "duration_min": 121
+      }
+    ],
+    "changes": 1,
+    "transfer_allowance_min": 47,
+    "typical_total_min": 226,
+    "services_per_day": 8,
+    "service_days": "daily"
+  },
+  "door_to_door_hours": 5.6,
+  "arrival_station": "Brugge",
+  "local_transport": "The historic centre is walkable from the station; the tourism office's own advice is to see the centre on foot. Detailed walking route not checked.",
+  "stay_areas": [
+    {
+      "name": "Historic centre (within the ring canal)",
+      "why": "Everything a first visit is for is inside the ring and reached on foot, per Visit Bruges.",
+      "from_station": "On foot from Brugge station, northwards into the centre; roughly 15–20 minutes. Route not checked in detail."
+    }
+  ],
+  "rejected_alternative": null,
+  "sources": [
+    {
+      "title": "Eurostar dated search, London → Bruges, 16–19 Oct 2026 (combined Eurostar + SNCB itineraries)",
+      "url": "https://www.eurostar.com/search/rw-en?origin=7015400&destination=8891009&adult=1&outbound=2026-10-16&inbound=2026-10-19",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Eurostar: connecting SNCB tickets (Any Belgian Station withdrawn; named-station SNCB ticket valid all day)",
+      "url": "https://www.eurostar.com/rw-en/travel-info/connecting-train/sncb",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Eurostar: arriving at the station (recommended check-in times)",
+      "url": "https://www.eurostar.com/rw-en/travel-info/your-trip/check-in",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Visit Bruges: discover Bruges on foot",
+      "url": "https://www.visitbruges.be/en/things-to-do/discover-bruges-on-foot",
+      "accessed": "2026-09-14"
+    }
+  ],
+  "checked": "2026-09-14",
+  "travel_dates_checked": "out 2026-10-16 (Fri), back 2026-10-19 (Mon)",
+  "notes": "Both directions are itineraries Eurostar itself sells as a pair (Eurostar + SNCB tickets for a named station); the SNCB leg is valid at any time on its date, so a missed connection means the next Brussels–Brugge train, not a new ticket. Outward 07:04→11:26 with 24 min at Brussels-Midi. Return 06:11→08:57 with 47 min at Brussels-Midi against Eurostar's recommended 45–60 min arrival there: workable but tight; an earlier SNCB train gives more margin and was not checked. SNCB's own site (belgiantrain.be) blocked automated access, so the SNCB timings are as shown on Eurostar's results. services_per_day is the number of Standard-available itineraries Eurostar displayed (10 shown, 6 available outward; 10 shown, 8 available return)."
+}

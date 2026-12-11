@@ -1,0 +1,100 @@
+{
+  "origin": "london",
+  "destination": "montpellier-france",
+  "status": "verified",
+  "mode": "rail",
+  "summary": "Out: Eurostar to Lille Europe, TGV to Montpellier Sud de France; back: TGV from Montpellier Saint-Roch to Lille Europe, Eurostar to London. One change each way, about 8 h",
+  "outward": {
+    "legs": [
+      {
+        "from": "London St Pancras International",
+        "to": "Lille Europe",
+        "operator": "Eurostar ES 9110",
+        "duration_min": 82
+      },
+      {
+        "from": "Lille Europe",
+        "to": "Montpellier Sud de France",
+        "operator": "SNCF TGV INOUI 9826",
+        "duration_min": 293
+      }
+    ],
+    "changes": 1,
+    "transfer_allowance_min": 91,
+    "typical_total_min": 466,
+    "services_per_day": null,
+    "service_days": "daily"
+  },
+  "return": {
+    "legs": [
+      {
+        "from": "Montpellier Saint-Roch",
+        "to": "Lille Europe",
+        "operator": "SNCF TGV INOUI",
+        "duration_min": 306
+      },
+      {
+        "from": "Lille Europe",
+        "to": "London St Pancras International",
+        "operator": "Eurostar",
+        "duration_min": 82
+      }
+    ],
+    "changes": 1,
+    "transfer_allowance_min": 95,
+    "typical_total_min": 483,
+    "services_per_day": null,
+    "service_days": "daily"
+  },
+  "door_to_door_hours": 9.9,
+  "arrival_station": "Montpellier Sud de France (outward); the return leaves from Montpellier Saint-Roch, the central station",
+  "local_transport": "Sud de France is out of town on the bypass line: tram line 1 to Gare Saint-Roch and the centre, published at about 20 minutes plus waiting. Saint-Roch is at the edge of the Écusson, on foot.",
+  "stay_areas": [
+    {
+      "name": "Écusson (historic centre)",
+      "why": "The principal historic sights, restaurants and pedestrian streets; the obvious base for a first, car-free visit, per the tourism office.",
+      "from_station": "From Montpellier Sud de France: tram line 1 to Gare Saint-Roch, about 20 minutes, then walk into the Écusson."
+    },
+    {
+      "name": "Gare Saint-Roch / Comédie",
+      "why": "Beside the central station and the Place de la Comédie; tram connections and walking access to the Écusson.",
+      "from_station": "From Montpellier Sud de France: tram line 1 to Gare Saint-Roch, about 20 minutes. If a train arrives at Saint-Roch itself, on foot."
+    }
+  ],
+  "rejected_alternative": "Return via Paris (Saint-Roch 05:50 → Gare de Lyon 09:18, Eurostar from Gare du Nord 11:02 → London 12:30, 7h 40m): the 104 minutes between Paris stations does not cover a ~30-minute RER D transfer plus Eurostar's 75–90-minute check-in, by 1–16 minutes. Outward via Paris (14:31 → 22:08 to Sud de France, 6h 37m, 57 min between stations) works and is 69 minutes faster than via Lille, but arrives late in the evening at the out-of-town station; the Lille routing is recorded for its same-station change.",
+  "sources": [
+    {
+      "title": "Montpellier tourism: arriving by train (Sud de France vs Saint-Roch, tram line 1)",
+      "url": "https://www.montpellier-tourisme.fr/pratique/acces-et-transport/venir-a-montpellier/en-train/",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Montpellier tourism: getting around by tram",
+      "url": "https://www.montpellier-tourisme.fr/pratique/acces-et-transport/se-deplacer-dans-montpellier/en-tramway/",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Montpellier Métropole: tram line 1 extended to Sud de France (Oct 2025)",
+      "url": "https://encommun.montpellier.fr/articles/2025-10-28-ligne-1-le-tramway-jusqua-la-gare-sud-de-france-ils-lattendaient-avec",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Eurostar: arriving at the station (recommended check-in times)",
+      "url": "https://www.eurostar.com/rw-en/travel-info/your-trip/check-in",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Eurostar dated return search, Montpellier → London, 19 Oct 2026",
+      "url": "https://www.eurostar.com/search/rw-en?origin=7015400&destination=8768888&adult=1&outbound=2026-10-16&inbound=2026-10-19&direction=inbound",
+      "accessed": "2026-09-15"
+    },
+    {
+      "title": "Eurostar dated search, London ↔ Montpellier Saint-Roch, 16–19 Oct 2026",
+      "url": "https://www.eurostar.com/search/rw-en?origin=7015400&destination=8777300&adult=1&outbound=2026-10-16&inbound=2026-10-19",
+      "accessed": "2026-09-15"
+    }
+  ],
+  "checked": "2026-09-15",
+  "travel_dates_checked": "out 2026-10-16 (Fri), back 2026-10-19 (Mon)",
+  "notes": "Outward checked 2026-09-14, return 2026-09-15. OUTWARD via Lille: 07:04→09:26 Eurostar ES 9110, 10:57→15:50 TGV INOUI 9826 to Sud de France; 7h 46m with 91 min at Lille Europe. RETURN via Lille: 14:54 Saint-Roch → 20:00 Lille Europe TGV INOUI (5h 06m), 21:35→21:57 Eurostar; 8h 03m with 95 min at Lille Europe against a 60-minute recommended arrival. STATIONS: the through TGVs out on 16 Oct arrived at Sud de France although Saint-Roch was selected; the return on 19 Oct departs Saint-Roch, and a dated Saint-Roch search also returned outward results, so Sud de France is not the only London-connected station - check which one the ticket names. Counts of workable combinations per day were not established, so no per-day count is given. The distance model gives 14h 42m for this journey."
+}

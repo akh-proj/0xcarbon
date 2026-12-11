@@ -1,0 +1,73 @@
+{
+  "origin": "london",
+  "destination": "lille-france",
+  "status": "verified",
+  "mode": "rail",
+  "summary": "London St Pancras → Lille Europe, direct Eurostar, 1h 22m",
+  "outward": {
+    "legs": [
+      {
+        "from": "London St Pancras International",
+        "to": "Lille Europe",
+        "operator": "Eurostar",
+        "duration_min": 82
+      }
+    ],
+    "changes": 0,
+    "transfer_allowance_min": 0,
+    "typical_total_min": 82,
+    "services_per_day": 5,
+    "service_days": "daily"
+  },
+  "return": {
+    "legs": [
+      {
+        "from": "Lille Europe",
+        "to": "London St Pancras International",
+        "operator": "Eurostar",
+        "duration_min": 82
+      }
+    ],
+    "changes": 0,
+    "transfer_allowance_min": 0,
+    "typical_total_min": 82,
+    "services_per_day": 8,
+    "service_days": "daily"
+  },
+  "door_to_door_hours": 3.4,
+  "arrival_station": "Lille Europe",
+  "local_transport": "Lille Europe is in the city, with Métro, tram and bus at the station. Lille Flandres is a different station, a short walk away; check which one an onward train uses.",
+  "stay_areas": [
+    {
+      "name": "Vieux-Lille",
+      "why": "The old town: the historic sights, restaurants and the compact centre in one walkable area, per the city tourism office.",
+      "from_station": "On foot from Lille Europe; the old town lies about a kilometre to the north-west. Walking route not checked in detail."
+    }
+  ],
+  "rejected_alternative": null,
+  "sources": [
+    {
+      "title": "Eurostar dated search, London → Lille, 16 Oct 2026 (outward results)",
+      "url": "https://www.eurostar.com/search/rw-en?origin=7015400&destination=8722326&adult=1&outbound=2026-10-16&inbound=2026-10-19",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Eurostar dated search, Lille → London, 19 Oct 2026 (return results)",
+      "url": "https://www.eurostar.com/search/rw-en?origin=7015400&destination=8722326&adult=1&outbound=2026-10-16&inbound=2026-10-19&direction=inbound",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Eurostar: arriving at the station (recommended check-in times)",
+      "url": "https://www.eurostar.com/rw-en/travel-info/your-trip/check-in",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Lille tourism office",
+      "url": "https://en.lilletourism.com/",
+      "accessed": "2026-09-14"
+    }
+  ],
+  "checked": "2026-09-14",
+  "travel_dates_checked": "out 2026-10-16 (Fri), back 2026-10-19 (Mon)",
+  "notes": "Outward 16 Oct: 8 direct trains shown, 5 with Standard seats when searched (07:04, 09:01, 13:01, 17:04, 19:34); 07:04→09:26. Return 19 Oct: 9 shown, 8 with Standard (08:35 to 21:35); 08:35→08:57. Eurostar recommends arriving 75 min before departure in London and 60 min in Lille; the door-to-door figure adds the site's standard 2 h overhead on top of the 1h 22m scheduled time to cover that and getting to the station. services_per_day counts departures with Standard availability on the date searched, not every train shown."
+}

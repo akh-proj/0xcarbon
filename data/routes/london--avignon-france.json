@@ -1,0 +1,95 @@
+{
+  "origin": "london",
+  "destination": "avignon-france",
+  "status": "verified",
+  "mode": "rail",
+  "summary": "Out via Paris (Eurostar to Gare du Nord, RER D to Gare de Lyon, TGV), back via Lille Europe; one change of train each way, 6–7 h",
+  "outward": {
+    "legs": [
+      {
+        "from": "London St Pancras International",
+        "to": "Paris Gare du Nord",
+        "operator": "Eurostar ES 9080",
+        "duration_min": 148
+      },
+      {
+        "from": "Paris Gare de Lyon",
+        "to": "Avignon TGV",
+        "operator": "SNCF TGV INOUI 6109",
+        "duration_min": 159
+      }
+    ],
+    "changes": 1,
+    "transfer_allowance_min": 69,
+    "typical_total_min": 376,
+    "services_per_day": null,
+    "service_days": "daily"
+  },
+  "return": {
+    "legs": [
+      {
+        "from": "Avignon TGV",
+        "to": "Lille Europe",
+        "operator": "SNCF TGV INOUI 12566",
+        "duration_min": 255
+      },
+      {
+        "from": "Lille Europe",
+        "to": "London St Pancras International",
+        "operator": "Eurostar ES 9153",
+        "duration_min": 82
+      }
+    ],
+    "changes": 1,
+    "transfer_allowance_min": 90,
+    "typical_total_min": 427,
+    "services_per_day": null,
+    "service_days": "daily"
+  },
+  "door_to_door_hours": 8.7,
+  "arrival_station": "Avignon TGV",
+  "local_transport": "Avignon TGV is outside the walled town. A TER shuttle (\"La Virgule\") runs to Avignon Centre, published as a 4-minute ride; its timetable on the date was not checked. Avignon Centre is at the walls.",
+  "stay_areas": [
+    {
+      "name": "Intra-muros (inside the walls)",
+      "why": "The historic centre: the Palais des Papes, the bridge and the old streets are all inside the walls and reached on foot, per the tourism office.",
+      "from_station": "TER shuttle from Avignon TGV to Avignon Centre (about 4 minutes), then walk in through the walls. Walking route not checked in detail."
+    }
+  ],
+  "rejected_alternative": "Via Paris on the return: the displayed itinerary (Avignon 16:42 → Paris Gare de Lyon 19:22, Eurostar from Gare du Nord 21:02) leaves 100 minutes between Paris stations, which does not cover a ~30-minute RER D transfer plus Eurostar's recommended 75–90-minute check-in. Outward via Lille (11:04 → 18:09, 6h 05m, 30-minute change) was shown but had no Standard seats on the date.",
+  "sources": [
+    {
+      "title": "Eurostar dated search, London → Avignon, 16–19 Oct 2026",
+      "url": "https://www.eurostar.com/search/rw-en?origin=7015400&destination=8731896&adult=1&outbound=2026-10-16&inbound=2026-10-19",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "SNCF Connect dated results, Avignon TGV → Lille Europe, 19 Oct 2026",
+      "url": "https://www.sncf-connect.com/home/shop/results/outward",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Eurostar: Paris Gare du Nord station guide (cross-Paris transfers)",
+      "url": "https://www.eurostar.com/rw-en/travel-info/your-trip/stations/paris-gare-du-nord",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Eurostar: arriving at the station (recommended check-in times)",
+      "url": "https://www.eurostar.com/rw-en/travel-info/your-trip/check-in",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Avignon tourism: getting here (TER to Avignon Centre)",
+      "url": "https://avignon-tourisme.com/informations-pratiques/comment-venir/",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Avignon Congrès: the 4-minute TGV–Centre shuttle",
+      "url": "https://avignon-congres-expo.com/congres-et-seminaires/destination-avignon/",
+      "accessed": "2026-09-14"
+    }
+  ],
+  "checked": "2026-09-14",
+  "travel_dates_checked": "out 2026-10-16 (Fri), back 2026-10-19 (Mon)",
+  "notes": "Outward 16 Oct via Paris: 06:01→09:29 Eurostar, RER D southbound Gare du Nord → Gare de Lyon (about 30 min, exact dated urban times not checked), 10:38→13:17 TGV; 6h 16m with 69 min between Paris stations, which is ample because a TGV needs no check-in. Return 19 Oct via Lille: 12:50→17:05 TGV, 18:35→18:57 Eurostar; 7h 07m with 90 min at Lille Europe. Counts of workable combinations per day were not established, so no per-day count is given. The distance model gives 14h 36m for this journey."
+}

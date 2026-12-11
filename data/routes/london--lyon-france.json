@@ -1,0 +1,110 @@
+{
+  "origin": "london",
+  "destination": "lyon-france",
+  "status": "verified",
+  "mode": "rail",
+  "summary": "London St Pancras → Lille Europe (Eurostar) → Lyon Part-Dieu (TGV), one change, about 6 h",
+  "outward": {
+    "legs": [
+      {
+        "from": "London St Pancras International",
+        "to": "Lille Europe",
+        "operator": "Eurostar",
+        "duration_min": 82
+      },
+      {
+        "from": "Lille Europe",
+        "to": "Lyon Part-Dieu",
+        "operator": "SNCF TGV INOUI",
+        "duration_min": 183
+      }
+    ],
+    "changes": 1,
+    "transfer_allowance_min": 91,
+    "typical_total_min": 356,
+    "services_per_day": null,
+    "service_days": "daily"
+  },
+  "return": {
+    "legs": [
+      {
+        "from": "Lyon Part-Dieu",
+        "to": "Lille Europe",
+        "operator": "SNCF TGV INOUI 12562",
+        "duration_min": 208
+      },
+      {
+        "from": "Lille Europe",
+        "to": "London St Pancras International",
+        "operator": "Eurostar ES 9141",
+        "duration_min": 87
+      }
+    ],
+    "changes": 1,
+    "transfer_allowance_min": 62,
+    "typical_total_min": 357,
+    "services_per_day": null,
+    "service_days": "daily"
+  },
+  "door_to_door_hours": 7.9,
+  "arrival_station": "Lyon Part-Dieu",
+  "local_transport": "Part-Dieu is the TGV station, east of the centre, on Métro line B and the tram network. Lyon Perrache is the other mainline station; the Lille TGVs use Part-Dieu.",
+  "stay_areas": [
+    {
+      "name": "Presqu'île",
+      "why": "The most central base: Bellecour, the shops, restaurants and the principal city-centre sights, per the Lyon tourism office. Suits a first visit.",
+      "from_station": "Métro B from Lyon Part-Dieu to Saxe-Gambetta, change to Métro D for Bellecour. Elapsed time not checked on the journey planner; two lines, one change."
+    },
+    {
+      "name": "Vieux Lyon",
+      "why": "The Renaissance old town: traboules, the cathedral quarter and the funicular up to Fourvière. Suits a visitor who wants the historic district over the shopping centre.",
+      "from_station": "Métro B from Lyon Part-Dieu to Saxe-Gambetta, change to Métro D for Vieux Lyon. Elapsed time not checked."
+    },
+    {
+      "name": "Part-Dieu",
+      "why": "The district around the arrival station: convenient for the train, shopping and onward transport, not the historic centre.",
+      "from_station": "On foot from Lyon Part-Dieu."
+    }
+  ],
+  "rejected_alternative": "Via Paris on the return: the displayed itinerary (Lyon 07:34 → Paris Gare de Lyon 09:30, Eurostar from Gare du Nord 11:02) leaves 92 minutes between Paris stations, which does not cover a ~30-minute RER D transfer plus Eurostar's recommended 75–90-minute check-in. Outward via Paris (13:31 → 19:54, 5h 23m, 53 min between stations) works and is 33 minutes faster than via Lille, but it crosses Paris with luggage; the Lille routing is recommended here for its single same-station change.",
+  "sources": [
+    {
+      "title": "Eurostar dated search, London → Lyon, 16–19 Oct 2026",
+      "url": "https://www.eurostar.com/search/rw-en?origin=7015400&destination=8772319&adult=1&outbound=2026-10-16&inbound=2026-10-19",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "SNCF Connect dated results, Lille Europe ↔ Lyon Part-Dieu, 16 and 19 Oct 2026",
+      "url": "https://www.sncf-connect.com/home/shop/results/outward",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Eurostar: Paris Gare du Nord station guide (cross-Paris transfers)",
+      "url": "https://www.eurostar.com/rw-en/travel-info/your-trip/stations/paris-gare-du-nord",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Eurostar: arriving at the station (recommended check-in times)",
+      "url": "https://www.eurostar.com/rw-en/travel-info/your-trip/check-in",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Visiter Lyon: the Part-Dieu district",
+      "url": "https://en.visiterlyon.com/discover/the-districts-of-lyon/the-part-dieu",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "Visiter Lyon: Gare de Lyon Part-Dieu (access and transfers)",
+      "url": "https://en.visiterlyon.com/stay/access-come-and-move-in-lyon/transport-and-transfers/gare-de-lyon-part-dieu",
+      "accessed": "2026-09-14"
+    },
+    {
+      "title": "TCL network map, 2026",
+      "url": "https://www.tcl.fr/sites/default/files/2026-08/Plan_Lyon_Villeurbanne__reseau_TCL.pdf",
+      "accessed": "2026-09-14"
+    }
+  ],
+  "checked": "2026-09-14",
+  "travel_dates_checked": "out 2026-10-16 (Fri), back 2026-10-19 (Mon)",
+  "notes": "Outward 16 Oct via Lille: 07:04→09:26 Eurostar, 10:57→14:00 TGV; 5h 56m with 91 min at Lille Europe. Return 19 Oct via Lille: 11:00→14:28 TGV, 15:30→15:57 Eurostar; 5h 57m with 62 min at Lille Europe against a recommended 60-minute Eurostar arrival there — workable, no slack. A faster outward via Lille (11:04→16:59, 4h 55m) was shown but had no Standard seats on the date. Counts of workable end-to-end combinations per day were not established, so no per-day count is given. SNCF warns engineering work can move Lille trains between Lille Europe and Lille Flandres; check the station on the ticket. The distance model gives 12h 06m for this journey."
+}
