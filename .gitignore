@@ -1,0 +1,7 @@
+# Raw public source dumps (about 260 MB; fetched by scripts/fetch_sources.py)
+data/raw/
+# Per-origin frontier shards written for the website
+public/
+__pycache__/
+*.pyc
+.env
