@@ -1,0 +1,2078 @@
+{
+ "_about": "Rail journey-time model input (scripts/rail_model.py). Hubs are major stations; edges are the fastest regular daytime direct service between two hubs, in hours, station to station. Every edge names where its time came from: s61 = a seat61.com page, wp = an English Wikipedia article, ledger = the site's own verified route ledger (data/routes/), all opened on the date in 'accessed'. 'unverified' = a published fastest scheduled time that has not yet been re-opened against a source; these are the edges to check first. Times feed a model, not a timetable: the site labels every result as modelled.",
+ "accessed": "2026-09-23",
+ "params": {
+  "overhead_h": 1.5,
+  "change_h": 1.1,
+  "last_leg_change_h": 0.6,
+  "cross_border_leg_h": 0.5,
+  "eurostar_checkin_h": 0.6,
+  "transfer_extra_h": {
+   "Paris": 0.3,
+   "London": 0.3
+  },
+  "conv_kmh": 90.0,
+  "conv_slow_kmh": 55.0,
+  "slow_cc": [
+   "RO",
+   "BG",
+   "RS",
+   "BA",
+   "MK",
+   "AL",
+   "ME",
+   "XK",
+   "MD",
+   "GR",
+   "TR",
+   "HR",
+   "LT",
+   "LV",
+   "EE",
+   "FI"
+  ],
+  "local_km": 12.0
+ },
+ "_params": {
+  "overhead_h": "door to door: reaching the first station and leaving the last one, both ends",
+  "change_h": "each change of train, including the typical wait for the connecting service",
+  "eurostar_checkin_h": "Eurostar's check-in and security, added once to any journey using it",
+  "transfer_extra_h": "added on top of change_h where a change means crossing the city between terminals",
+  "conv_kmh": "average speed, on track distance (great circle x rail_detour), of the leg from the nearest hub to a destination that is not a hub",
+  "conv_slow_kmh": "the same where the destination is in a country with no fast conventional network (slow_cc)",
+  "local_km": "a destination this close to a hub is treated as the hub itself",
+  "last_leg_change_h": "the change onto the final, regional train from the nearest hub",
+  "cross_border_leg_h": "added to a last leg that crosses a national border, where regional through trains are rare"
+ },
+ "hubs": {
+  "London": [
+   51.531,
+   -0.126,
+   "GB"
+  ],
+  "Birmingham": [
+   52.478,
+   -1.899,
+   "GB"
+  ],
+  "Manchester": [
+   53.477,
+   -2.231,
+   "GB"
+  ],
+  "Liverpool": [
+   53.407,
+   -2.978,
+   "GB"
+  ],
+  "Leeds": [
+   53.795,
+   -1.548,
+   "GB"
+  ],
+  "Sheffield": [
+   53.378,
+   -1.462,
+   "GB"
+  ],
+  "Nottingham": [
+   52.947,
+   -1.146,
+   "GB"
+  ],
+  "Newcastle": [
+   54.968,
+   -1.617,
+   "GB"
+  ],
+  "York": [
+   53.958,
+   -1.093,
+   "GB"
+  ],
+  "Edinburgh": [
+   55.952,
+   -3.189,
+   "GB"
+  ],
+  "Glasgow": [
+   55.861,
+   -4.258,
+   "GB"
+  ],
+  "Bristol": [
+   51.449,
+   -2.581,
+   "GB"
+  ],
+  "Cardiff": [
+   51.476,
+   -3.179,
+   "GB"
+  ],
+  "Southampton": [
+   50.907,
+   -1.414,
+   "GB"
+  ],
+  "Exeter": [
+   50.729,
+   -3.544,
+   "GB"
+  ],
+  "Plymouth": [
+   50.378,
+   -4.143,
+   "GB"
+  ],
+  "Norwich": [
+   52.627,
+   1.307,
+   "GB"
+  ],
+  "Brighton": [
+   50.829,
+   -0.141,
+   "GB"
+  ],
+  "Inverness": [
+   57.48,
+   -4.223,
+   "GB"
+  ],
+  "Aberdeen": [
+   57.144,
+   -2.099,
+   "GB"
+  ],
+  "Preston": [
+   53.756,
+   -2.708,
+   "GB"
+  ],
+  "Paris": [
+   48.857,
+   2.352,
+   "FR"
+  ],
+  "Lille": [
+   50.639,
+   3.075,
+   "FR"
+  ],
+  "Lyon": [
+   45.76,
+   4.86,
+   "FR"
+  ],
+  "Marseille": [
+   43.303,
+   5.38,
+   "FR"
+  ],
+  "Bordeaux": [
+   44.826,
+   -0.556,
+   "FR"
+  ],
+  "Toulouse": [
+   43.611,
+   1.454,
+   "FR"
+  ],
+  "Nice": [
+   43.705,
+   7.262,
+   "FR"
+  ],
+  "Montpellier": [
+   43.605,
+   3.881,
+   "FR"
+  ],
+  "Avignon": [
+   43.922,
+   4.786,
+   "FR"
+  ],
+  "Nantes": [
+   47.217,
+   -1.542,
+   "FR"
+  ],
+  "Rennes": [
+   48.103,
+   -1.672,
+   "FR"
+  ],
+  "Strasbourg": [
+   48.585,
+   7.735,
+   "FR"
+  ],
+  "Perpignan": [
+   42.696,
+   2.879,
+   "FR"
+  ],
+  "Dijon": [
+   47.323,
+   5.027,
+   "FR"
+  ],
+  "Tours": [
+   47.39,
+   0.694,
+   "FR"
+  ],
+  "Rouen": [
+   49.449,
+   1.094,
+   "FR"
+  ],
+  "Grenoble": [
+   45.191,
+   5.715,
+   "FR"
+  ],
+  "Bayonne": [
+   43.497,
+   -1.47,
+   "FR"
+  ],
+  "Brest": [
+   48.388,
+   -4.479,
+   "FR"
+  ],
+  "Nimes": [
+   43.832,
+   4.366,
+   "FR"
+  ],
+  "Metz": [
+   49.11,
+   6.177,
+   "FR"
+  ],
+  "Toulon": [
+   43.128,
+   5.93,
+   "FR"
+  ],
+  "Poitiers": [
+   46.582,
+   0.334,
+   "FR"
+  ],
+  "Brussels": [
+   50.836,
+   4.336,
+   "BE"
+  ],
+  "Bruges": [
+   51.197,
+   3.217,
+   "BE"
+  ],
+  "Antwerp": [
+   51.217,
+   4.421,
+   "BE"
+  ],
+  "Amsterdam": [
+   52.379,
+   4.9,
+   "NL"
+  ],
+  "Rotterdam": [
+   51.925,
+   4.469,
+   "NL"
+  ],
+  "Cologne": [
+   50.943,
+   6.959,
+   "DE"
+  ],
+  "Frankfurt": [
+   50.107,
+   8.663,
+   "DE"
+  ],
+  "Stuttgart": [
+   48.784,
+   9.182,
+   "DE"
+  ],
+  "Munich": [
+   48.14,
+   11.558,
+   "DE"
+  ],
+  "Berlin": [
+   52.525,
+   13.369,
+   "DE"
+  ],
+  "Hamburg": [
+   53.553,
+   10.007,
+   "DE"
+  ],
+  "Hanover": [
+   52.377,
+   9.742,
+   "DE"
+  ],
+  "Nuremberg": [
+   49.446,
+   11.082,
+   "DE"
+  ],
+  "Leipzig": [
+   51.345,
+   12.382,
+   "DE"
+  ],
+  "Dresden": [
+   51.04,
+   13.732,
+   "DE"
+  ],
+  "Zurich": [
+   47.378,
+   8.54,
+   "CH"
+  ],
+  "Basel": [
+   47.548,
+   7.59,
+   "CH"
+  ],
+  "Geneva": [
+   46.21,
+   6.142,
+   "CH"
+  ],
+  "Bern": [
+   46.949,
+   7.439,
+   "CH"
+  ],
+  "Lugano": [
+   46.005,
+   8.947,
+   "CH"
+  ],
+  "Vienna": [
+   48.185,
+   16.376,
+   "AT"
+  ],
+  "Salzburg": [
+   47.813,
+   13.046,
+   "AT"
+  ],
+  "Innsbruck": [
+   47.263,
+   11.401,
+   "AT"
+  ],
+  "Graz": [
+   47.072,
+   15.418,
+   "AT"
+  ],
+  "Milan": [
+   45.486,
+   9.204,
+   "IT"
+  ],
+  "Turin": [
+   45.062,
+   7.678,
+   "IT"
+  ],
+  "Venice": [
+   45.441,
+   12.321,
+   "IT"
+  ],
+  "Verona": [
+   45.429,
+   10.982,
+   "IT"
+  ],
+  "Bologna": [
+   44.506,
+   11.343,
+   "IT"
+  ],
+  "Florence": [
+   43.776,
+   11.248,
+   "IT"
+  ],
+  "Rome": [
+   41.901,
+   12.501,
+   "IT"
+  ],
+  "Naples": [
+   40.853,
+   14.272,
+   "IT"
+  ],
+  "Genoa": [
+   44.418,
+   8.921,
+   "IT"
+  ],
+  "Salerno": [
+   40.675,
+   14.772,
+   "IT"
+  ],
+  "Bari": [
+   41.118,
+   16.87,
+   "IT"
+  ],
+  "Pisa": [
+   43.708,
+   10.398,
+   "IT"
+  ],
+  "Reggio Calabria": [
+   38.104,
+   15.641,
+   "IT"
+  ],
+  "Ancona": [
+   43.607,
+   13.499,
+   "IT"
+  ],
+  "Madrid": [
+   40.407,
+   -3.691,
+   "ES"
+  ],
+  "Barcelona": [
+   41.379,
+   2.14,
+   "ES"
+  ],
+  "Valencia": [
+   39.466,
+   -0.377,
+   "ES"
+  ],
+  "Seville": [
+   37.392,
+   -5.975,
+   "ES"
+  ],
+  "Malaga": [
+   36.712,
+   -4.432,
+   "ES"
+  ],
+  "Cordoba": [
+   37.889,
+   -4.789,
+   "ES"
+  ],
+  "Granada": [
+   37.184,
+   -3.609,
+   "ES"
+  ],
+  "Alicante": [
+   38.344,
+   -0.495,
+   "ES"
+  ],
+  "Zaragoza": [
+   41.658,
+   -0.911,
+   "ES"
+  ],
+  "Girona": [
+   41.979,
+   2.817,
+   "ES"
+  ],
+  "Bilbao": [
+   43.259,
+   -2.927,
+   "ES"
+  ],
+  "Valladolid": [
+   41.643,
+   -4.735,
+   "ES"
+  ],
+  "Santiago de Compostela": [
+   42.871,
+   -8.544,
+   "ES"
+  ],
+  "Cadiz": [
+   36.528,
+   -6.288,
+   "ES"
+  ],
+  "Oviedo": [
+   43.367,
+   -5.857,
+   "ES"
+  ],
+  "Vigo": [
+   42.234,
+   -8.712,
+   "ES"
+  ],
+  "Lisbon": [
+   38.714,
+   -9.123,
+   "PT"
+  ],
+  "Porto": [
+   41.149,
+   -8.585,
+   "PT"
+  ],
+  "Faro": [
+   37.019,
+   -7.941,
+   "PT"
+  ],
+  "Copenhagen": [
+   55.673,
+   12.565,
+   "DK"
+  ],
+  "Aarhus": [
+   56.15,
+   10.204,
+   "DK"
+  ],
+  "Malmo": [
+   55.609,
+   13.0,
+   "SE"
+  ],
+  "Gothenburg": [
+   57.709,
+   11.973,
+   "SE"
+  ],
+  "Stockholm": [
+   59.33,
+   18.058,
+   "SE"
+  ],
+  "Oslo": [
+   59.911,
+   10.753,
+   "NO"
+  ],
+  "Bergen": [
+   60.39,
+   5.333,
+   "NO"
+  ],
+  "Trondheim": [
+   63.436,
+   10.399,
+   "NO"
+  ],
+  "Prague": [
+   50.083,
+   14.435,
+   "CZ"
+  ],
+  "Brno": [
+   49.191,
+   16.613,
+   "CZ"
+  ],
+  "Warsaw": [
+   52.229,
+   21.003,
+   "PL"
+  ],
+  "Krakow": [
+   50.068,
+   19.947,
+   "PL"
+  ],
+  "Gdansk": [
+   54.356,
+   18.644,
+   "PL"
+  ],
+  "Poznan": [
+   52.402,
+   16.912,
+   "PL"
+  ],
+  "Budapest": [
+   47.5,
+   19.084,
+   "HU"
+  ],
+  "Bratislava": [
+   48.158,
+   17.107,
+   "SK"
+  ],
+  "Athens": [
+   38.004,
+   23.721,
+   "GR"
+  ],
+  "Thessaloniki": [
+   40.644,
+   22.93,
+   "GR"
+  ]
+ },
+ "edges": [
+  [
+   "London",
+   "Paris",
+   2.33,
+   "s61:France.htm 'Eurostar from London St Pancras to Paris Gare du Nord in 2h20'",
+   "eurostar"
+  ],
+  [
+   "London",
+   "Brussels",
+   2.02,
+   "s61:Belgium.htm 'London to Brussels 2h01'",
+   "eurostar"
+  ],
+  [
+   "London",
+   "Lille",
+   1.37,
+   "s61:France.htm 'London & Lille in 1h22'; ledger:london--lille-france 82 min",
+   "eurostar"
+  ],
+  [
+   "London",
+   "Amsterdam",
+   3.92,
+   "s61:Austria.htm 'London & Amsterdam in just 3h55'",
+   "eurostar"
+  ],
+  [
+   "London",
+   "Birmingham",
+   1.35,
+   "unverified"
+  ],
+  [
+   "London",
+   "Manchester",
+   2.1,
+   "unverified"
+  ],
+  [
+   "London",
+   "Liverpool",
+   2.2,
+   "unverified"
+  ],
+  [
+   "London",
+   "Leeds",
+   2.2,
+   "unverified"
+  ],
+  [
+   "London",
+   "Sheffield",
+   2.0,
+   "unverified"
+  ],
+  [
+   "London",
+   "Nottingham",
+   1.7,
+   "unverified"
+  ],
+  [
+   "London",
+   "York",
+   1.85,
+   "unverified"
+  ],
+  [
+   "London",
+   "Newcastle",
+   2.85,
+   "unverified"
+  ],
+  [
+   "London",
+   "Edinburgh",
+   4.35,
+   "unverified"
+  ],
+  [
+   "London",
+   "Glasgow",
+   4.5,
+   "unverified"
+  ],
+  [
+   "London",
+   "Bristol",
+   1.6,
+   "unverified"
+  ],
+  [
+   "London",
+   "Cardiff",
+   1.9,
+   "unverified"
+  ],
+  [
+   "London",
+   "Southampton",
+   1.3,
+   "unverified"
+  ],
+  [
+   "London",
+   "Exeter",
+   2.1,
+   "unverified"
+  ],
+  [
+   "London",
+   "Norwich",
+   1.8,
+   "unverified"
+  ],
+  [
+   "London",
+   "Brighton",
+   1.0,
+   "unverified"
+  ],
+  [
+   "London",
+   "Preston",
+   2.2,
+   "unverified"
+  ],
+  [
+   "Exeter",
+   "Plymouth",
+   1.0,
+   "unverified"
+  ],
+  [
+   "Bristol",
+   "Exeter",
+   1.0,
+   "unverified"
+  ],
+  [
+   "Bristol",
+   "Cardiff",
+   0.9,
+   "unverified"
+  ],
+  [
+   "Birmingham",
+   "Bristol",
+   1.4,
+   "unverified"
+  ],
+  [
+   "Birmingham",
+   "Manchester",
+   1.5,
+   "unverified"
+  ],
+  [
+   "Birmingham",
+   "Nottingham",
+   1.2,
+   "unverified"
+  ],
+  [
+   "Birmingham",
+   "Sheffield",
+   1.1,
+   "unverified"
+  ],
+  [
+   "Manchester",
+   "Leeds",
+   0.9,
+   "unverified"
+  ],
+  [
+   "Manchester",
+   "Liverpool",
+   0.7,
+   "unverified"
+  ],
+  [
+   "Manchester",
+   "Preston",
+   0.6,
+   "unverified"
+  ],
+  [
+   "Sheffield",
+   "Leeds",
+   0.75,
+   "unverified"
+  ],
+  [
+   "Leeds",
+   "York",
+   0.4,
+   "unverified"
+  ],
+  [
+   "York",
+   "Newcastle",
+   1.0,
+   "unverified"
+  ],
+  [
+   "Newcastle",
+   "Edinburgh",
+   1.5,
+   "unverified"
+  ],
+  [
+   "Preston",
+   "Glasgow",
+   2.6,
+   "unverified"
+  ],
+  [
+   "Edinburgh",
+   "Glasgow",
+   0.85,
+   "unverified"
+  ],
+  [
+   "Edinburgh",
+   "Aberdeen",
+   2.5,
+   "unverified"
+  ],
+  [
+   "Edinburgh",
+   "Inverness",
+   3.5,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Lille",
+   1.03,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Lyon",
+   2.0,
+   "s61:France.htm 'Paris Gare de Lyon with Lyon Part Dieu every hour in 2 hours'"
+  ],
+  [
+   "Paris",
+   "Marseille",
+   3.08,
+   "s61:France.htm 'Paris Gare de Lyon to Marseille in 3h05'"
+  ],
+  [
+   "Paris",
+   "Bordeaux",
+   2.07,
+   "s61:France.htm 'TGV to Bordeaux St Jean taking as little as 2h04'; ledger:london--bordeaux-france 123 min"
+  ],
+  [
+   "Paris",
+   "Nice",
+   5.67,
+   "s61:France.htm 'Paris Gare de Lyon to Nice in as little as 5h40'"
+  ],
+  [
+   "Paris",
+   "Avignon",
+   2.65,
+   "ledger:london--avignon-france 159 min"
+  ],
+  [
+   "Paris",
+   "Montpellier",
+   3.33,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Nimes",
+   3.0,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Toulon",
+   3.9,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Perpignan",
+   5.0,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Strasbourg",
+   1.78,
+   "s61:France.htm 'Paris to Strasbourg in as little as 1h47'"
+  ],
+  [
+   "Paris",
+   "Metz",
+   1.4,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Rennes",
+   1.42,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Nantes",
+   2.0,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Brest",
+   3.5,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Tours",
+   1.1,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Poitiers",
+   1.4,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Dijon",
+   1.6,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Grenoble",
+   3.0,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Rouen",
+   1.2,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Bayonne",
+   4.0,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Toulouse",
+   4.2,
+   "unverified"
+  ],
+  [
+   "Paris",
+   "Geneva",
+   3.08,
+   "s61:Switzerland.htm 'TGV-Lyria ... from Paris to Geneva in 3h05'"
+  ],
+  [
+   "Paris",
+   "Basel",
+   3.05,
+   "s61:Switzerland.htm 'from Paris to Basel in only 3h04'"
+  ],
+  [
+   "Paris",
+   "Zurich",
+   4.07,
+   "s61:Switzerland.htm 'or Zurich in 4h04'"
+  ],
+  [
+   "Paris",
+   "Frankfurt",
+   3.63,
+   "s61:Germany.htm 'Paris Gare de l'Est & Frankfurt (Main) Hbf in as little as 3h38'"
+  ],
+  [
+   "Paris",
+   "Stuttgart",
+   3.17,
+   "s61:Germany.htm 'Paris & Stuttgart in 3h10'"
+  ],
+  [
+   "Paris",
+   "Munich",
+   5.73,
+   "s61:trains-from-Munich.htm 06:51 to 12:35 arriving Paris Gare de l'Est"
+  ],
+  [
+   "Paris",
+   "Brussels",
+   1.42,
+   "s61:trains-from-Brussels.htm 'Brussels to Paris by high-speed train in 1h25'"
+  ],
+  [
+   "Paris",
+   "Barcelona",
+   6.68,
+   "wp:Perpignan–Barcelona high-speed rail line 'current Paris-Barcelona travel time by train is 6h 41m'"
+  ],
+  [
+   "Paris",
+   "Turin",
+   5.67,
+   "s61:Italy.htm 'Paris to Turin (5h40)'"
+  ],
+  [
+   "Paris",
+   "Milan",
+   7.0,
+   "s61:Italy.htm 'Paris to Turin (5h40) or Milan (7h'"
+  ],
+  [
+   "Lille",
+   "Lyon",
+   3.05,
+   "ledger:london--lyon-france 183 min"
+  ],
+  [
+   "Lille",
+   "Montpellier",
+   4.88,
+   "ledger:london--montpellier-france 293 min"
+  ],
+  [
+   "Lille",
+   "Avignon",
+   4.25,
+   "ledger:london--avignon-france return 255 min"
+  ],
+  [
+   "Lille",
+   "Bordeaux",
+   4.5,
+   "s61:France.htm 'TGV Duplex to Bordeaux taking around 4h30'"
+  ],
+  [
+   "Lille",
+   "Marseille",
+   4.6,
+   "unverified"
+  ],
+  [
+   "Lille",
+   "Brussels",
+   0.6,
+   "unverified"
+  ],
+  [
+   "Lyon",
+   "Marseille",
+   1.67,
+   "unverified"
+  ],
+  [
+   "Lyon",
+   "Avignon",
+   1.1,
+   "unverified"
+  ],
+  [
+   "Lyon",
+   "Montpellier",
+   1.67,
+   "unverified"
+  ],
+  [
+   "Lyon",
+   "Grenoble",
+   1.3,
+   "unverified"
+  ],
+  [
+   "Lyon",
+   "Geneva",
+   1.9,
+   "unverified"
+  ],
+  [
+   "Lyon",
+   "Dijon",
+   1.6,
+   "unverified"
+  ],
+  [
+   "Lyon",
+   "Barcelona",
+   5.0,
+   "unverified"
+  ],
+  [
+   "Lyon",
+   "Turin",
+   4.0,
+   "unverified"
+  ],
+  [
+   "Marseille",
+   "Nice",
+   2.58,
+   "s61:trains-from-Frankfurt.htm 'Marseille to Nice takes just 2h35'"
+  ],
+  [
+   "Marseille",
+   "Avignon",
+   0.5,
+   "unverified"
+  ],
+  [
+   "Marseille",
+   "Toulon",
+   0.75,
+   "unverified"
+  ],
+  [
+   "Marseille",
+   "Montpellier",
+   1.7,
+   "unverified"
+  ],
+  [
+   "Montpellier",
+   "Nimes",
+   0.4,
+   "unverified"
+  ],
+  [
+   "Montpellier",
+   "Perpignan",
+   1.8,
+   "unverified"
+  ],
+  [
+   "Montpellier",
+   "Toulouse",
+   2.1,
+   "unverified"
+  ],
+  [
+   "Perpignan",
+   "Girona",
+   0.6,
+   "unverified"
+  ],
+  [
+   "Perpignan",
+   "Barcelona",
+   1.4,
+   "unverified"
+  ],
+  [
+   "Bordeaux",
+   "Toulouse",
+   2.05,
+   "s61:trains-from-Bordeaux.htm 'Bordeaux to Toulouse in just over 2 hours'"
+  ],
+  [
+   "Bordeaux",
+   "Bayonne",
+   1.8,
+   "unverified"
+  ],
+  [
+   "Bordeaux",
+   "Poitiers",
+   1.1,
+   "unverified"
+  ],
+  [
+   "Tours",
+   "Poitiers",
+   0.7,
+   "unverified"
+  ],
+  [
+   "Nantes",
+   "Rennes",
+   1.3,
+   "unverified"
+  ],
+  [
+   "Rennes",
+   "Brest",
+   2.1,
+   "unverified"
+  ],
+  [
+   "Nice",
+   "Genoa",
+   3.3,
+   "unverified"
+  ],
+  [
+   "Strasbourg",
+   "Frankfurt",
+   1.85,
+   "s61:trains-from-Frankfurt.htm 'Frankfurt to Strasbourg takes as little as 1h51'"
+  ],
+  [
+   "Strasbourg",
+   "Basel",
+   1.3,
+   "s61:trains-from-Strasbourg.htm 'Strasbourg to Basel by TER in 1h18'"
+  ],
+  [
+   "Strasbourg",
+   "Metz",
+   1.4,
+   "unverified"
+  ],
+  [
+   "Dijon",
+   "Basel",
+   2.0,
+   "unverified"
+  ],
+  [
+   "Brussels",
+   "Bruges",
+   0.95,
+   "ledger:london--bruges-belgium 57 min"
+  ],
+  [
+   "Brussels",
+   "Antwerp",
+   0.6,
+   "unverified"
+  ],
+  [
+   "Brussels",
+   "Amsterdam",
+   1.9,
+   "unverified"
+  ],
+  [
+   "Antwerp",
+   "Rotterdam",
+   0.6,
+   "unverified"
+  ],
+  [
+   "Rotterdam",
+   "Amsterdam",
+   0.7,
+   "unverified"
+  ],
+  [
+   "Brussels",
+   "Cologne",
+   1.83,
+   "s61:Germany.htm 'from Brussels to Cologne in 1h50'"
+  ],
+  [
+   "Brussels",
+   "Frankfurt",
+   3.03,
+   "s61:Germany.htm 'Cologne in 1h50 or Frankfurt in 3h02'"
+  ],
+  [
+   "Amsterdam",
+   "Cologne",
+   2.67,
+   "unverified"
+  ],
+  [
+   "Amsterdam",
+   "Frankfurt",
+   3.9,
+   "unverified"
+  ],
+  [
+   "Amsterdam",
+   "Berlin",
+   5.73,
+   "s61:trains-from-Berlin.htm 'city centre to city centre in 5h44'"
+  ],
+  [
+   "Amsterdam",
+   "Hanover",
+   4.3,
+   "unverified"
+  ],
+  [
+   "Cologne",
+   "Frankfurt",
+   1.1,
+   "wp:Cologne–Frankfurt high-speed rail line 'fastest time in 2023 is 66 minutes'"
+  ],
+  [
+   "Cologne",
+   "Berlin",
+   4.25,
+   "s61:trains-from-Berlin.htm 'Berlin to Cologne by ICE train in around 4h'"
+  ],
+  [
+   "Cologne",
+   "Hamburg",
+   4.0,
+   "unverified"
+  ],
+  [
+   "Cologne",
+   "Hanover",
+   2.7,
+   "unverified"
+  ],
+  [
+   "Frankfurt",
+   "Munich",
+   3.42,
+   "wp:Intercity-Express 'Frankfurt and Munich ... taking 3:25 hours'"
+  ],
+  [
+   "Frankfurt",
+   "Stuttgart",
+   1.3,
+   "unverified"
+  ],
+  [
+   "Frankfurt",
+   "Nuremberg",
+   2.0,
+   "unverified"
+  ],
+  [
+   "Frankfurt",
+   "Berlin",
+   4.17,
+   "s61:trains-from-Frankfurt.htm 'Frankfurt to Berlin, it takes just 4h10'"
+  ],
+  [
+   "Frankfurt",
+   "Hanover",
+   2.3,
+   "unverified"
+  ],
+  [
+   "Frankfurt",
+   "Hamburg",
+   3.6,
+   "unverified"
+  ],
+  [
+   "Frankfurt",
+   "Basel",
+   2.9,
+   "unverified"
+  ],
+  [
+   "Frankfurt",
+   "Leipzig",
+   3.0,
+   "unverified"
+  ],
+  [
+   "Stuttgart",
+   "Munich",
+   2.2,
+   "unverified"
+  ],
+  [
+   "Stuttgart",
+   "Zurich",
+   3.0,
+   "unverified"
+  ],
+  [
+   "Berlin",
+   "Munich",
+   3.83,
+   "s61:trains-from-Berlin.htm 'as little as 3h50 by luxurious ICE train'"
+  ],
+  [
+   "Berlin",
+   "Hamburg",
+   1.75,
+   "unverified"
+  ],
+  [
+   "Berlin",
+   "Hanover",
+   1.7,
+   "unverified"
+  ],
+  [
+   "Berlin",
+   "Leipzig",
+   1.2,
+   "unverified"
+  ],
+  [
+   "Berlin",
+   "Dresden",
+   1.9,
+   "unverified"
+  ],
+  [
+   "Berlin",
+   "Poznan",
+   2.8,
+   "unverified"
+  ],
+  [
+   "Berlin",
+   "Copenhagen",
+   7.0,
+   "unverified"
+  ],
+  [
+   "Hamburg",
+   "Hanover",
+   1.25,
+   "unverified"
+  ],
+  [
+   "Hamburg",
+   "Copenhagen",
+   4.75,
+   "unverified"
+  ],
+  [
+   "Hamburg",
+   "Aarhus",
+   4.6,
+   "unverified"
+  ],
+  [
+   "Leipzig",
+   "Nuremberg",
+   2.2,
+   "unverified"
+  ],
+  [
+   "Leipzig",
+   "Dresden",
+   1.1,
+   "unverified"
+  ],
+  [
+   "Nuremberg",
+   "Munich",
+   1.1,
+   "unverified"
+  ],
+  [
+   "Nuremberg",
+   "Berlin",
+   3.0,
+   "unverified"
+  ],
+  [
+   "Dresden",
+   "Prague",
+   2.3,
+   "unverified"
+  ],
+  [
+   "Munich",
+   "Zurich",
+   3.53,
+   "s61:Switzerland.htm 'Zurich & Munich in 3h32'"
+  ],
+  [
+   "Munich",
+   "Verona",
+   5.5,
+   "s61:trains-from-Munich.htm 'journey time 5h30'"
+  ],
+  [
+   "Munich",
+   "Vienna",
+   4.0,
+   "s61:trains-from-Munich.htm 'Munich to Vienna takes only 4 hours'"
+  ],
+  [
+   "Munich",
+   "Salzburg",
+   1.5,
+   "unverified"
+  ],
+  [
+   "Munich",
+   "Innsbruck",
+   1.75,
+   "unverified"
+  ],
+  [
+   "Munich",
+   "Prague",
+   5.7,
+   "unverified"
+  ],
+  [
+   "Zurich",
+   "Basel",
+   0.9,
+   "unverified"
+  ],
+  [
+   "Zurich",
+   "Bern",
+   0.95,
+   "unverified"
+  ],
+  [
+   "Zurich",
+   "Geneva",
+   2.7,
+   "unverified"
+  ],
+  [
+   "Zurich",
+   "Lugano",
+   2.0,
+   "unverified"
+  ],
+  [
+   "Zurich",
+   "Milan",
+   3.28,
+   "s61:trains-from-Milan.htm 'Milan to Zurich takes just 3h17'"
+  ],
+  [
+   "Zurich",
+   "Innsbruck",
+   3.52,
+   "s61:Austria.htm 'Zurich to Innsbruck by Austrian railjet in 3h31'"
+  ],
+  [
+   "Basel",
+   "Bern",
+   0.95,
+   "unverified"
+  ],
+  [
+   "Bern",
+   "Geneva",
+   1.8,
+   "unverified"
+  ],
+  [
+   "Geneva",
+   "Milan",
+   3.8,
+   "unverified"
+  ],
+  [
+   "Lugano",
+   "Milan",
+   1.2,
+   "unverified"
+  ],
+  [
+   "Vienna",
+   "Salzburg",
+   2.42,
+   "s61:trains-from-Salzburg.htm 'Salzburg to Vienna Hbf in around 2h25'"
+  ],
+  [
+   "Salzburg",
+   "Innsbruck",
+   1.8,
+   "unverified"
+  ],
+  [
+   "Innsbruck",
+   "Verona",
+   3.5,
+   "unverified"
+  ],
+  [
+   "Vienna",
+   "Graz",
+   2.43,
+   "s61:Austria.htm 'Vienna to Graz takes as little as 2h26'"
+  ],
+  [
+   "Vienna",
+   "Budapest",
+   2.65,
+   "unverified"
+  ],
+  [
+   "Vienna",
+   "Bratislava",
+   1.0,
+   "unverified"
+  ],
+  [
+   "Vienna",
+   "Brno",
+   1.5,
+   "unverified"
+  ],
+  [
+   "Vienna",
+   "Prague",
+   4.0,
+   "unverified"
+  ],
+  [
+   "Vienna",
+   "Warsaw",
+   7.0,
+   "unverified"
+  ],
+  [
+   "Bratislava",
+   "Budapest",
+   2.4,
+   "unverified"
+  ],
+  [
+   "Brno",
+   "Prague",
+   2.5,
+   "unverified"
+  ],
+  [
+   "Milan",
+   "Rome",
+   2.92,
+   "s61:trains-from-Rome.htm 'Rome to Milan takes just 2h55'"
+  ],
+  [
+   "Milan",
+   "Venice",
+   2.28,
+   "s61:trains-from-Venice.htm 'Venice to Milan in 2h17'"
+  ],
+  [
+   "Milan",
+   "Turin",
+   1.0,
+   "wp:High-speed rail in Italy 'a 59-minute journey between Milan Centrale and Turin Porta Nuova'"
+  ],
+  [
+   "Milan",
+   "Bologna",
+   1.08,
+   "wp:Milan–Bologna high-speed railway 'about 1 hour and 5 minutes'"
+  ],
+  [
+   "Milan",
+   "Verona",
+   1.2,
+   "unverified"
+  ],
+  [
+   "Milan",
+   "Genoa",
+   1.7,
+   "unverified"
+  ],
+  [
+   "Verona",
+   "Venice",
+   1.2,
+   "unverified"
+  ],
+  [
+   "Verona",
+   "Bologna",
+   1.0,
+   "unverified"
+  ],
+  [
+   "Bologna",
+   "Florence",
+   0.62,
+   "unverified"
+  ],
+  [
+   "Bologna",
+   "Venice",
+   1.5,
+   "unverified"
+  ],
+  [
+   "Bologna",
+   "Ancona",
+   1.8,
+   "unverified"
+  ],
+  [
+   "Florence",
+   "Rome",
+   1.53,
+   "s61:trains-from-Rome.htm 'Rome to Florence 1h32'"
+  ],
+  [
+   "Florence",
+   "Venice",
+   1.88,
+   "s61:trains-from-Venice.htm 'Venice to Florence takes as little as 1h53'"
+  ],
+  [
+   "Florence",
+   "Pisa",
+   1.0,
+   "unverified"
+  ],
+  [
+   "Genoa",
+   "Pisa",
+   2.0,
+   "unverified"
+  ],
+  [
+   "Rome",
+   "Naples",
+   1.17,
+   "s61:trains-from-Rome.htm 'Rome to Naples 1h10'"
+  ],
+  [
+   "Rome",
+   "Ancona",
+   3.2,
+   "unverified"
+  ],
+  [
+   "Rome",
+   "Bari",
+   4.0,
+   "unverified"
+  ],
+  [
+   "Naples",
+   "Salerno",
+   0.6,
+   "unverified"
+  ],
+  [
+   "Naples",
+   "Bari",
+   3.8,
+   "unverified"
+  ],
+  [
+   "Salerno",
+   "Reggio Calabria",
+   3.5,
+   "unverified"
+  ],
+  [
+   "Madrid",
+   "Barcelona",
+   2.5,
+   "s61:trains-from-Madrid.htm 'link Madrid & Barcelona in as little as 2h30'; wp:Madrid–Barcelona high-speed rail line '2 hours 30 minutes'"
+  ],
+  [
+   "Madrid",
+   "Seville",
+   2.4,
+   "wp:Madrid–Seville high-speed rail line 'reduced down to 2 hours and 20 minutes'"
+  ],
+  [
+   "Madrid",
+   "Valencia",
+   1.63,
+   "wp:High-speed rail in Spain 'cover the 391 km (243 mi) in 1 hour 38 minutes'"
+  ],
+  [
+   "Madrid",
+   "Alicante",
+   2.2,
+   "wp:High-speed rail in Spain 'Madrid and Alicante in 2 hours 12 minutes'"
+  ],
+  [
+   "Madrid",
+   "Bilbao",
+   4.83,
+   "s61:trains-from-Madrid.htm 'journey time around 4h50'"
+  ],
+  [
+   "Madrid",
+   "Malaga",
+   2.5,
+   "unverified"
+  ],
+  [
+   "Madrid",
+   "Cordoba",
+   1.75,
+   "unverified"
+  ],
+  [
+   "Madrid",
+   "Granada",
+   3.25,
+   "unverified"
+  ],
+  [
+   "Madrid",
+   "Zaragoza",
+   1.3,
+   "unverified"
+  ],
+  [
+   "Madrid",
+   "Valladolid",
+   1.0,
+   "unverified"
+  ],
+  [
+   "Madrid",
+   "Santiago de Compostela",
+   3.3,
+   "unverified"
+  ],
+  [
+   "Madrid",
+   "Oviedo",
+   3.3,
+   "unverified"
+  ],
+  [
+   "Cordoba",
+   "Seville",
+   0.75,
+   "unverified"
+  ],
+  [
+   "Cordoba",
+   "Malaga",
+   0.9,
+   "unverified"
+  ],
+  [
+   "Seville",
+   "Cadiz",
+   1.6,
+   "unverified"
+  ],
+  [
+   "Zaragoza",
+   "Barcelona",
+   1.4,
+   "unverified"
+  ],
+  [
+   "Barcelona",
+   "Girona",
+   0.6,
+   "unverified"
+  ],
+  [
+   "Barcelona",
+   "Valencia",
+   3.0,
+   "unverified"
+  ],
+  [
+   "Valencia",
+   "Alicante",
+   1.8,
+   "unverified"
+  ],
+  [
+   "Santiago de Compostela",
+   "Vigo",
+   1.0,
+   "unverified"
+  ],
+  [
+   "Lisbon",
+   "Porto",
+   2.9,
+   "unverified"
+  ],
+  [
+   "Lisbon",
+   "Faro",
+   3.0,
+   "unverified"
+  ],
+  [
+   "Porto",
+   "Vigo",
+   2.3,
+   "unverified"
+  ],
+  [
+   "Copenhagen",
+   "Malmo",
+   0.6,
+   "wp:Öresund Line 'reduce journey times between the two city centres from 35 minutes'"
+  ],
+  [
+   "Copenhagen",
+   "Gothenburg",
+   3.58,
+   "s61:trains-from-Amsterdam.htm 'Copenhagen to Gothenburg ... journey time 3h35'"
+  ],
+  [
+   "Copenhagen",
+   "Stockholm",
+   5.25,
+   "unverified"
+  ],
+  [
+   "Copenhagen",
+   "Aarhus",
+   2.9,
+   "unverified"
+  ],
+  [
+   "Stockholm",
+   "Gothenburg",
+   3.02,
+   "s61:trains-from-Stockholm.htm 'X2000 & SJ3000 trains on this major route ... taking 3h01'"
+  ],
+  [
+   "Stockholm",
+   "Malmo",
+   4.43,
+   "s61:trains-from-Stockholm.htm 'trains leave roughly hourly taking around 4h26'"
+  ],
+  [
+   "Stockholm",
+   "Oslo",
+   5.9,
+   "s61:trains-from-Oslo.htm 'Oslo to Stockholm, 2 Intercity trains taking 5h54'"
+  ],
+  [
+   "Oslo",
+   "Gothenburg",
+   3.8,
+   "unverified"
+  ],
+  [
+   "Oslo",
+   "Bergen",
+   6.53,
+   "wp:Bergen Line 'the fastest line used 6 hours and 32 minutes from Oslo to Bergen'"
+  ],
+  [
+   "Oslo",
+   "Trondheim",
+   6.6,
+   "unverified"
+  ],
+  [
+   "Warsaw",
+   "Krakow",
+   2.33,
+   "s61:trains-from-Warsaw.htm 'Warsaw to Krakow in as little as 2h20'"
+  ],
+  [
+   "Warsaw",
+   "Gdansk",
+   2.97,
+   "wp:Rail transport in Poland 'from Gdańsk to Warsaw to 2 hours 58 minutes'"
+  ],
+  [
+   "Warsaw",
+   "Poznan",
+   2.5,
+   "unverified"
+  ],
+  [
+   "Athens",
+   "Thessaloniki",
+   4.3,
+   "unverified"
+  ],
+  [
+   "Amsterdam",
+   "Paris",
+   3.33,
+   "s61:trains-from-Berlin.htm 'Amsterdam to Paris by Eurostar (formerly Thalys) in 3h20'"
+  ],
+  [
+   "Cologne",
+   "Paris",
+   3.33,
+   "s61:trains-from-Bordeaux.htm 'Paris to Cologne by Eurostar (formerly Thalys) takes 3h20'"
+  ],
+  [
+   "Milan",
+   "Florence",
+   1.65,
+   "s61:trains-from-Amsterdam.htm 'Milan to Florence in just 1h39'"
+  ],
+  [
+   "Florence",
+   "Naples",
+   2.48,
+   "s61:trains-from-Florence.htm 'Florence to Naples takes as little as 2h29'"
+  ],
+  [
+   "Milan",
+   "Naples",
+   4.25,
+   "s61:trains-from-Naples.htm 'Naples to Milan takes as little as 4h15'"
+  ],
+  [
+   "Naples",
+   "Venice",
+   5.08,
+   "s61:trains-from-Naples.htm 'Naples to Venice takes 5h05'"
+  ],
+  [
+   "Rome",
+   "Venice",
+   3.75,
+   "s61:trains-from-Rome.htm 'Rome to Venice takes 3h45'"
+  ],
+  [
+   "Lyon",
+   "Nice",
+   5.67,
+   "s61:France.htm 'Lyon to Nice in as little as 5h40'"
+  ]
+ ]
+}

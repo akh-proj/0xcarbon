@@ -1,0 +1,8 @@
+{
+ "note": "Destinations whose access could not be confirmed by research. build_dataset.py drops them from the pool, so they reach no frontier, ranking, card or booking prompt on any page. Add a place only with a reason and a source; remove it only when access has been confirmed. Reached from: 2026-10-08 external audit (change 3) and data/airports/london.json.",
+ "unconfirmed": [
+  {"id": "2473551", "slug": "el-mgarsa-tunisia", "name": "El Mgarsa", "country": "Tunisia",
+   "reason": "The settlement could not be matched reliably; nearest airport not established.",
+   "source": "data/airports/london.json (research 2026-09-15)", "added": "2026-10-08"}
+ ]
+}

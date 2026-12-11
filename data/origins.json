@@ -1,0 +1,258 @@
+{
+ "london": {
+  "name": "London",
+  "lat": 51.5085,
+  "lon": -0.1257,
+  "rail": "gb",
+  "cc": "GB",
+  "country": "United Kingdom"
+ },
+ "manchester": {
+  "name": "Manchester",
+  "lat": 53.4809,
+  "lon": -2.2374,
+  "rail": "gb",
+  "cc": "GB",
+  "country": "United Kingdom"
+ },
+ "birmingham": {
+  "name": "Birmingham",
+  "lat": 52.4814,
+  "lon": -1.8998,
+  "rail": "gb",
+  "cc": "GB",
+  "country": "United Kingdom"
+ },
+ "glasgow": {
+  "name": "Glasgow",
+  "lat": 55.8651,
+  "lon": -4.2576,
+  "rail": "gb",
+  "cc": "GB",
+  "country": "United Kingdom"
+ },
+ "edinburgh": {
+  "name": "Edinburgh",
+  "lat": 55.9521,
+  "lon": -3.1965,
+  "rail": "gb",
+  "cc": "GB",
+  "country": "United Kingdom"
+ },
+ "leeds": {
+  "name": "Leeds",
+  "lat": 53.7965,
+  "lon": -1.5478,
+  "rail": "gb",
+  "cc": "GB",
+  "country": "United Kingdom"
+ },
+ "liverpool": {
+  "name": "Liverpool",
+  "lat": 53.4106,
+  "lon": -2.9779,
+  "rail": "gb",
+  "cc": "GB",
+  "country": "United Kingdom"
+ },
+ "bristol": {
+  "name": "Bristol",
+  "lat": 51.4552,
+  "lon": -2.5966,
+  "rail": "gb",
+  "cc": "GB",
+  "country": "United Kingdom"
+ },
+ "newcastle": {
+  "name": "Newcastle",
+  "lat": 54.9733,
+  "lon": -1.614,
+  "rail": "gb",
+  "cc": "GB",
+  "country": "United Kingdom"
+ },
+ "cardiff": {
+  "name": "Cardiff",
+  "lat": 51.48,
+  "lon": -3.18,
+  "rail": "gb",
+  "cc": "GB",
+  "country": "United Kingdom"
+ },
+ "sheffield": {
+  "name": "Sheffield",
+  "lat": 53.383,
+  "lon": -1.4659,
+  "rail": "gb",
+  "cc": "GB",
+  "country": "United Kingdom"
+ },
+ "nottingham": {
+  "name": "Nottingham",
+  "lat": 52.9536,
+  "lon": -1.1505,
+  "rail": "gb",
+  "cc": "GB",
+  "country": "United Kingdom"
+ },
+ "southampton": {
+  "name": "Southampton",
+  "lat": 50.904,
+  "lon": -1.4043,
+  "rail": "gb",
+  "cc": "GB",
+  "country": "United Kingdom"
+ },
+ "dublin": {
+  "name": "Dublin",
+  "lat": 53.3331,
+  "lon": -6.2489,
+  "rail": "none",
+  "cc": "IE",
+  "country": "Ireland"
+ },
+ "paris": {
+  "name": "Paris",
+  "lat": 48.8534,
+  "lon": 2.3488,
+  "rail": "eu",
+  "cc": "FR",
+  "country": "France"
+ },
+ "amsterdam": {
+  "name": "Amsterdam",
+  "lat": 52.374,
+  "lon": 4.8897,
+  "rail": "eu",
+  "cc": "NL",
+  "country": "The Netherlands"
+ },
+ "brussels": {
+  "name": "Brussels",
+  "lat": 50.8505,
+  "lon": 4.3488,
+  "rail": "eu",
+  "cc": "BE",
+  "country": "Belgium"
+ },
+ "berlin": {
+  "name": "Berlin",
+  "lat": 52.5244,
+  "lon": 13.4105,
+  "rail": "eu",
+  "cc": "DE",
+  "country": "Germany"
+ },
+ "frankfurt": {
+  "name": "Frankfurt",
+  "lat": 50.1155,
+  "lon": 8.6842,
+  "rail": "eu",
+  "cc": "DE",
+  "country": "Germany"
+ },
+ "munich": {
+  "name": "Munich",
+  "lat": 48.1374,
+  "lon": 11.5755,
+  "rail": "eu",
+  "cc": "DE",
+  "country": "Germany"
+ },
+ "zurich": {
+  "name": "Zurich",
+  "lat": 47.3667,
+  "lon": 8.55,
+  "rail": "eu",
+  "cc": "CH",
+  "country": "Switzerland"
+ },
+ "vienna": {
+  "name": "Vienna",
+  "lat": 48.2085,
+  "lon": 16.3721,
+  "rail": "eu",
+  "cc": "AT",
+  "country": "Austria"
+ },
+ "milan": {
+  "name": "Milan",
+  "lat": 45.4643,
+  "lon": 9.1895,
+  "rail": "eu",
+  "cc": "IT",
+  "country": "Italy"
+ },
+ "rome": {
+  "name": "Rome",
+  "lat": 41.8919,
+  "lon": 12.5113,
+  "rail": "eu",
+  "cc": "IT",
+  "country": "Italy"
+ },
+ "barcelona": {
+  "name": "Barcelona",
+  "lat": 41.3888,
+  "lon": 2.159,
+  "rail": "eu",
+  "cc": "ES",
+  "country": "Spain"
+ },
+ "madrid": {
+  "name": "Madrid",
+  "lat": 40.4165,
+  "lon": -3.7026,
+  "rail": "eu",
+  "cc": "ES",
+  "country": "Spain"
+ },
+ "lisbon": {
+  "name": "Lisbon",
+  "lat": 38.7251,
+  "lon": -9.1498,
+  "rail": "eu",
+  "cc": "PT",
+  "country": "Portugal"
+ },
+ "copenhagen": {
+  "name": "Copenhagen",
+  "lat": 55.6759,
+  "lon": 12.5655,
+  "rail": "eu",
+  "cc": "DK",
+  "country": "Denmark"
+ },
+ "stockholm": {
+  "name": "Stockholm",
+  "lat": 59.3294,
+  "lon": 18.0687,
+  "rail": "eu",
+  "cc": "SE",
+  "country": "Sweden"
+ },
+ "oslo": {
+  "name": "Oslo",
+  "lat": 59.9127,
+  "lon": 10.7461,
+  "rail": "eu",
+  "cc": "NO",
+  "country": "Norway"
+ },
+ "prague": {
+  "name": "Prague",
+  "lat": 50.088,
+  "lon": 14.4208,
+  "rail": "eu",
+  "cc": "CZ",
+  "country": "Czechia"
+ },
+ "warsaw": {
+  "name": "Warsaw",
+  "lat": 52.2298,
+  "lon": 21.0118,
+  "rail": "eu",
+  "cc": "PL",
+  "country": "Poland"
+ }
+}
